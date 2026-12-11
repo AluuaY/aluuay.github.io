@@ -16,9 +16,9 @@ try:
         month = month +1
         debt = debt - pay
         if debt < 0:
-            debt = 0
-            print("Месяц", month, "осталось", debt)
-        print("Выплачено за", month, "мес.")
+           debt = 0
+        print("Месяц", month, "осталось", debt)
+    print("Выплачено за", month, "мес.")
 except ValueError:
     print("Нужно ввести число")
 
